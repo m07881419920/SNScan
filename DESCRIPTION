@@ -1,0 +1,16 @@
+Package: SNScan
+Title: Self-Normalized Scan Procedure for Epidemic Mean Change Detection
+Version: 0.0.0.9000
+Authors@R: 
+    person("Hanwei", "Zhang", email = "h.zhang103@lse.ac.uk", role = c("aut", "cre"))
+Description: Tools for detecting epidemic change-in-mean intervals using self-normalized scan statistics and aggregation.
+License: MIT + file LICENSE
+Depends: R (>= 4.3)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Imports: 
+    putils,
+    stats
+Remotes:  
+    wangtengyao/putils
